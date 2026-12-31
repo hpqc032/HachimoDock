@@ -1,0 +1,12 @@
+Observed on native Wayland with GTK_IM_MODULE=wayland.
+Window height: 1024 logical px.
+Unpatched GTK/Wayland trace while the text box was visible:
+zwp_text_input_v3.set_cursor_rectangle(569, 1374, 2, 20)
+
+Separate run with the local probe, using the same field:
+Textarea viewport bounds (left right top bottom): 557 1555 759 841
+Ancestor scroll offset: 511
+WebView offset within GTK toplevel: 47
+GTK caret location: requested (569, 1327), corrected (569, 769)
+
+Second scroll position: requested (646, 1452), corrected (646, 533).
